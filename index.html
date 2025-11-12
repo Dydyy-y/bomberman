@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bomberman</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="game-container">
+    <h1 class="game-title">💣 BOMBERMAN MATRIX</h1>
+
+    <canvas id="canvas"></canvas>
+
+    <div class="game-stats">
+      <div class="stat-item">
+        <span class="stat-icon">❤️</span>
+        <span class="stat-label">Vies:</span>
+        <span class="stat-value" id="lives">3</span>
+      </div>
+
+      <div class="stat-item">
+        <span class="stat-icon">💣</span>
+        <span class="stat-label">Bombes:</span>
+        <span class="stat-value" id="bombs">1/1</span>
+      </div>
+
+      <div class="stat-item">
+        <span class="stat-icon">🔥</span>
+        <span class="stat-label">Portée:</span>
+        <span class="stat-value" id="range">2</span>
+      </div>
+
+      <div class="stat-item">
+        <span class="stat-icon">⏱️</span>
+        <span class="stat-label">Temps:</span>
+        <span class="stat-value" id="time">00:00</span>
+      </div>
+    </div>
+
+    <button id="restartButton" style="display: none">🔄 Redémarrer</button>
+  </div>
+
+  <script src="config/GameConfig.js"></script>
+  <script src="entities/Entity.js"></script>
+  <script src="entities/Player.js"></script>
+  <script src="entities/Bomb.js"></script>
+  <script src="entities/Explosion.js"></script>
+  <script src="entities/PowerUp.js"></script>
+  <script src="entities/Wall.js"></script>
+  <script src="Level.js"></script>
+  <script src="Game.js"></script>
+</body>
+
+</html>
